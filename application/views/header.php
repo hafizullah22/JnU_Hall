@@ -106,7 +106,7 @@
       <div class="text-md-end mt-2 mt-md-0">
   <a href="https://jnu.ac.bd/" target="_blank" 
      class="btn btn-sm btn-outline-primary fw-semibold px-3 py-1 rounded-pill">
-    🌐 Official Website
+    🌐 JnU Website
   </a>
 </div>
     </div>
